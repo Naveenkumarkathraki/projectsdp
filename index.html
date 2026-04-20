@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamVibe | Modern OTT Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for standard icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Modern Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <h1 class="logo">StreamVibe</h1>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">TV Shows</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">My List</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <i class="fas fa-search search-icon"></i>
+            <i class="fas fa-bell bell-icon"></i>
+            <div class="user-profile">
+                <!-- Using Unsplash for Placeholder -->
+                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="User Profile">
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Background Banner -->
+    <header class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Featured Movie Background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h2 class="hero-title">Cosmic Isolation</h2>
+            <p class="hero-description">
+                A lone astronaut must navigate the perilous unknown of deep space to find a way back home. An epic tale of survival and determination.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-play"><i class="fas fa-play"></i> Play</button>
+                <button class="btn btn-info"><i class="fas fa-info-circle"></i> More Info</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Rows (The Grid) -->
+    <main class="content-container">
+
+        <!-- Category: Trending Now -->
+        <section class="content-row">
+            <h3 class="row-title">Trending Now</h3>
+            <div class="row-posters">
+                <!-- Poster Item 1 -->
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="The Last Ember Poster">
+                    <!-- Overlay dynamically reveals Genre and Rating on Hover -->
+                    <div class="movie-info">
+                        <h4>The Last Ember</h4>
+                        <p class="genre">Sci-Fi / Thriller</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.8/5</p>
+                    </div>
+                </div>
+                <!-- Poster Item 2 -->
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1574267432553-4b462808152a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Neon City Poster">
+                    <div class="movie-info">
+                        <h4>Neon City</h4>
+                        <p class="genre">Cyberpunk / Action</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.5/5</p>
+                    </div>
+                </div>
+                <!-- Poster Item 3 -->
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Silent Echoes Poster">
+                    <div class="movie-info">
+                        <h4>Silent Echoes</h4>
+                        <p class="genre">Horror / Mystery</p>
+                        <p class="rating">IMDb: 7.9</p>
+                    </div>
+                </div>
+                <!-- Poster Item 4 -->
+                 <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Lost in Time Poster">
+                    <div class="movie-info">
+                        <h4>Lost in Time</h4>
+                        <p class="genre">Adventure / Fantasy</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.2/5</p>
+                    </div>
+                </div>
+                <!-- Poster Item 5 -->
+                 <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="The Great Journey Poster">
+                    <div class="movie-info">
+                        <h4>The Great Journey</h4>
+                        <p class="genre">Documentary</p>
+                        <p class="rating">IMDb: 8.8</p>
+                    </div>
+                </div>
+                 <!-- Poster Item 6 -->
+                 <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Lens Focus Poster">
+                    <div class="movie-info">
+                        <h4>Lens Focus</h4>
+                        <p class="genre">Drama / Thriller</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.1/5</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category: Action Thrillers -->
+        <section class="content-row">
+            <h3 class="row-title">Action Thrillers</h3>
+            <div class="row-posters">
+                <!-- Posters -->
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1508344928928-7137b29de216?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Mountain High Poster">
+                    <div class="movie-info">
+                        <h4>Mountain High</h4>
+                        <p class="genre">Action / Adventure</p>
+                        <p class="rating">IMDb: 8.1</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Feline Instinct Poster">
+                    <div class="movie-info">
+                        <h4>Feline Instinct</h4>
+                        <p class="genre">Action / Crime</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.0/5</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Desert Heat Poster">
+                    <div class="movie-info">
+                        <h4>Desert Heat</h4>
+                        <p class="genre">Thriller / Action</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.6/5</p>
+                    </div>
+                </div>
+                 <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1519074069444-1ba4fff66d16?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="The Chase Poster">
+                    <div class="movie-info">
+                        <h4>The Chase</h4>
+                        <p class="genre">Action / Comedy</p>
+                        <p class="rating">IMDb: 7.5</p>
+                    </div>
+                </div>
+                 <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1605806616949-1e87b487cb2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Underground Poster">
+                    <div class="movie-info">
+                        <h4>Underground</h4>
+                        <p class="genre">Crime / Thriller</p>
+                        <p class="rating"><i class="fas fa-star"></i> 4.7/5</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
